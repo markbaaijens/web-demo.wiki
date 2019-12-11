@@ -1,5 +1,3 @@
-# Roadmap
-
 ## Create API
 * logging
 * authentication/authorisation (token)
