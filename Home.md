@@ -8,6 +8,7 @@
 * (testing) python test-framework (unittest/api)
 
 ## Create Flask-client
+* Use Bootstrap
 * Previous/next
 * Search list
 
