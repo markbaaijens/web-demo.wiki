@@ -7,6 +7,7 @@
 
 ## Create Flask-client
 * Use Bootstrap
+* Use Font Awesome [Notes](Notes)
 * Previous/next
 * Search list
 
