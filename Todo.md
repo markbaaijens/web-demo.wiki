@@ -1,3 +1,7 @@
 # Todo
 
-* Show model-engine in api-info; and on website
+* logging
+* authentication/authorisation (token)
+* database persistence SQLAlchemy
+* (testing) python test-framework (unittest/api)
+* (frontend) angular
