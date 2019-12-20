@@ -2,6 +2,12 @@
 
 * logging
 * authentication/authorisation (token)
-* database persistence SQLAlchemy
+* models SQLAlchemy
+  * file (done)
+  * sqlite (done)
+  * mysql
+  * sqlite + sqlalchemy
+  * mysql + sqlalchemy
+  * firebase https://firebase.google.com/products/realtime-database/
 * (testing) python test-framework (unittest/api)
 * (frontend) angular
