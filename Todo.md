@@ -10,4 +10,7 @@
   * mysql + sqlalchemy
   * firebase https://firebase.google.com/products/realtime-database/
 * (testing) python test-framework (unittest/api)
-* (frontend) angular
+* frontend 
+  * flask-wtf /bootstrap
+  * angular
+  * vue https://buttercms.com/blog/comparing-angular-vs-vue
