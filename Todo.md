@@ -9,6 +9,7 @@
   * sqlite + sqlalchemy
   * mysql + sqlalchemy
   * firebase https://firebase.google.com/products/realtime-database/
+* SQL-builder
 * (testing) python test-framework (unittest/api)
 * frontend 
   * flask-wtf /bootstrap
