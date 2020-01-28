@@ -11,6 +11,7 @@
   * firebase https://firebase.google.com/products/realtime-database/
 * SQL-builder
 * (testing) python test-framework (unittest/api)
+  * Restful Booker https://dev.to/dowenb/automated-rest-api-testing-with-python-2jm5
 * frontend 
   * flask-wtf /bootstrap
   * angular
