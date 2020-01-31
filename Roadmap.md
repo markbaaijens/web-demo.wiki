@@ -15,4 +15,8 @@
 (todo)
 
 ## Deployment
-(todo)
+* VPS: OVHCloud https://www.ovh.nl/vps/
+* Certificaten (HTTPS): CertBot https://certbot.eff.org/
+* DNS: 
+  * TransIP (incl. eigen domein) https://www.transip.nl/
+  * FreeDNS (zonder eigen domein)  
